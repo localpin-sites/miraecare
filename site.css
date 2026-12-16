@@ -616,6 +616,39 @@ header nav{margin-left:auto;margin-right:auto}
 .qp.show{opacity:1;visibility:visible;transform:none}
 
 /* ===== 미래케어 덧입힘 ===== */
+/* 사회복지 실무 과정 */
+.prc{background:linear-gradient(180deg,#F3F8F6,#fff)}
+.prc .sec-hd h2 em{font-style:normal;color:var(--pri)}
+.pr-grid{display:grid;grid-template-columns:1fr 1fr .78fr;gap:22px;margin-top:40px;align-items:stretch}
+.pr-card{background:#fff;border:1px solid #D5ECE7;border-radius:22px;padding:28px 26px 26px;box-shadow:0 14px 34px -22px rgba(15,110,100,.45);display:flex;flex-direction:column}
+.pr-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.pr-no{font:800 13px/1 Inter,sans-serif;letter-spacing:.06em;color:var(--pri);background:#E1F2EE;border-radius:999px;padding:7px 12px;white-space:nowrap}
+.pr-when{font-weight:800;font-size:13px;color:#fff;background:#0D2A30;border-radius:8px;padding:6px 10px;white-space:nowrap}
+.pr-card h3{font-size:28px;font-weight:900;letter-spacing:-.03em;margin:6px 0 12px;color:#0D2A30}
+.pr-q{font-weight:800;font-size:16px;color:#0B5A54;margin:0}
+.pr-qs{font-size:14px;color:#5B6B6E;margin:6px 0 18px}
+.pr-steps{list-style:none;margin:auto 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.pr-steps li{font-size:13px;line-height:1.45;color:#4A5A5D}
+.pr-steps img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px;display:block;margin-bottom:9px}
+.pr-steps b{display:block;font-size:15px;color:#0D2A30;margin-bottom:2px}
+.pr-steps i{font-style:normal;font:800 11px/1 Inter,sans-serif;color:var(--pri);display:block;margin-bottom:5px}
+.pr-card.nx{background:#0D2A30;border-color:#0D2A30;color:#CFE3DF;justify-content:center}
+.pr-card.nx h3{color:#fff}.pr-card.nx .pr-no{background:rgba(95,227,203,.16);color:#5FE3CB}.pr-card.nx .pr-when{background:#5FE3CB;color:#06222A}
+.pr-card.nx p{font-size:15px;line-height:1.65;margin:0 0 10px}
+.pr-flow{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.pr-flow li{font-size:13px;font-weight:700;border:1px solid rgba(207,227,223,.35);border-radius:999px;padding:7px 12px;white-space:nowrap}
+.pr-flow li.on{background:#5FE3CB;color:#06222A;border-color:#5FE3CB}
+.pr-info{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:22px;background:#fff;border:1px solid #D5ECE7;border-radius:18px;overflow:hidden}
+.pr-info div{padding:18px 18px 20px;border-left:1px solid #E3EFEC}.pr-info div:first-child{border-left:0}
+.pr-info small{display:block;font-size:12px;font-weight:800;color:var(--pri);margin-bottom:6px}
+.pr-info p{margin:0;font-size:14.5px;font-weight:700;line-height:1.5;color:#0D2A30}
+.pr-cta{display:flex;justify-content:center;gap:12px;margin-top:26px;flex-wrap:wrap}
+.pr-cta a{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:999px;font-weight:800;font-size:16px;white-space:nowrap}
+.pr-cta .a1{background:var(--pri);color:#fff}.pr-cta .a2{border:1.5px solid var(--pri);color:var(--pri);background:#fff}
+@media(max-width:1100px){.pr-grid{grid-template-columns:1fr 1fr}.pr-card.nx{grid-column:1/-1}.pr-info{grid-template-columns:repeat(2,1fr)}.pr-info div{border-left:0;border-top:1px solid #E3EFEC}.pr-info div:nth-child(-n+2){border-top:0}.pr-info div:nth-child(even){border-left:1px solid #E3EFEC}.pr-info div:last-child{grid-column:1/-1;border-left:0}}
+@media(max-width:760px){.pr-grid{grid-template-columns:1fr;gap:16px;margin-top:26px}.pr-card{padding:22px 18px 20px}.pr-card h3{font-size:24px}.pr-q{font-size:15.5px}.pr-steps{gap:8px}.pr-steps li{font-size:12.5px}.pr-steps b{font-size:14.5px}.pr-info p{font-size:14px}}
+@media(max-width:480px){.pr-steps{grid-template-columns:1fr;gap:10px}.pr-steps li{display:grid;grid-template-columns:96px 1fr;column-gap:12px;align-items:center}.pr-steps img{grid-row:1/4;margin:0}.pr-info div{padding:14px 14px 16px}.pr-cta a{flex:1 1 100%}}
+
 .brand img{height:46px;width:auto;display:block}
 footer .brand img{height:40px}
 .hd-tel{display:flex;align-items:center;gap:6px;font-weight:800;font-size:15px;color:var(--pri);margin-right:12px;white-space:nowrap}
