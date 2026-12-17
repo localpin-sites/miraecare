@@ -720,7 +720,7 @@ footer .brand img{height:40px}
 .cc-foot{margin:10px 0 0;font-size:13px;color:#6B7385;text-align:center}
 .sr-fee b.sm{font-size:16px}
 /* 이달의 과정 OPEN */
-.opn{padding-top:96px;overflow:hidden}
+.opn{padding-top:96px;padding-bottom:80px;overflow:hidden}
 .opn-h{text-align:center;font-size:42px;font-weight:800;letter-spacing:-.035em;margin:0 0 46px;color:var(--ink)}
 .opn-h em{font-style:normal;color:var(--pri)}
 .opn-stage{position:relative;height:470px;max-width:1100px;margin:0 auto}
@@ -773,7 +773,7 @@ footer .brand img{height:40px}
 .loc-map:hover img{transform:scale(1.03)}
 @media (max-width:1000px){.cards.three{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:47%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:10px}.cards.three>*{scroll-snap-align:start}.oc{width:320px}.oc.o-l{transform:translate(-50%,-50%) translateX(-280px) scale(.6)}.oc.o-r{transform:translate(-50%,-50%) translateX(280px) scale(.6)}.opn-stage{height:420px}}
 @media (max-width:760px){
-  .opn{padding-top:64px}
+  .opn{padding-top:64px;padding-bottom:48px}
   .opn-h{font-size:26px;margin-bottom:26px}
   .opn-stage{height:380px}
   .oc{width:270px}
