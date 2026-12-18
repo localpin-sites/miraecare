@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<title>센터 관리 · 미래케어 평생교육원</title>
+<meta name="description" content="교육 신청·소식 관리 화면">
+<meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.ico"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@600;800&display=swap">
+<link rel="stylesheet" href="site.css?v=20261217c">
+<link rel="stylesheet" href="news.css?v=20261217c">
+</head>
+<body class="ad-body">
+<header class="ad-top" id="adTop" hidden><div class="ad-top-in"><a href="admin.html"><img src="img/logo-h.png" alt="미래케어 평생교육원" width="120" height="40"></a><span>관리자</span></div></header>
+<main id="top" class="ad-wrap">
+  <section id="vOff" class="ad-card ad-off" hidden><h2>센터 관리</h2><p>센터 관리 화면은 아직 연결 전입니다.<br>연결이 끝나면 이곳에서 로그인해 교육 신청을 확인하고 소식을 올리실 수 있습니다.</p></section>
+
+  <section id="vAuth" class="lm" hidden>
+    <div class="lm-card">
+      <div class="lm-l"><img src="img/logo-h.png" alt="미래케어 평생교육원" width="150" height="50"><svg class="lm-ill" viewBox="0 0 360 260" aria-hidden="true"><rect x="10" y="30" width="250" height="160" rx="10" fill="#E9F3F1"/><rect x="10" y="30" width="250" height="20" rx="10" fill="#CFE3DF"/><circle cx="26" cy="40" r="3" fill="#fff"/><circle cx="37" cy="40" r="3" fill="#fff"/><circle cx="48" cy="40" r="3" fill="#fff"/><rect x="28" y="64" width="62" height="40" rx="6" fill="#fff"/><rect x="104" y="64" width="62" height="40" rx="6" fill="#fff"/><rect x="180" y="64" width="62" height="40" rx="6" fill="#FFE4DE"/><rect x="28" y="118" width="214" height="10" rx="5" fill="#fff"/><rect x="28" y="136" width="170" height="10" rx="5" fill="#fff"/><rect x="28" y="154" width="190" height="10" rx="5" fill="#fff"/><path d="M48 82h30M122 82h30M198 82h30" stroke="#0F766E" stroke-width="5" stroke-linecap="round"/><g transform="translate(262 70)"><circle cx="34" cy="22" r="17" fill="#F2C6A8"/><path d="M17 20c0-14 12-20 22-18 9 1 14 8 13 16-7-6-17-7-35 2z" fill="#0D2A30"/><path d="M8 118c2-48 10-72 26-72s26 24 26 72z" fill="#0F766E"/><path d="M12 76c-14 8-26 12-36 10" stroke="#F2C6A8" stroke-width="9" stroke-linecap="round"/><path d="M22 118l-6 64M46 118l8 64" stroke="#0D2A30" stroke-width="12" stroke-linecap="round"/><path d="M8 184h16M48 184h18" stroke="#0D2A30" stroke-width="7" stroke-linecap="round"/></g><path d="M0 255h360" stroke="#DCEBE7" stroke-width="2"/></svg><p>교육 신청 관리 · 교육원 소식 관리</p></div>
+      <div class="lm-r">
+        <form id="lgForm" class="lm-f">
+          <h1>관리자 로그인</h1>
+          <input type="text" id="lgId" placeholder="아이디" autocomplete="username" autocapitalize="off" spellcheck="false" aria-label="아이디" required>
+          <input type="password" id="lgPw" placeholder="비밀번호" autocomplete="current-password" aria-label="비밀번호" required>
+          <label class="lm-rem"><input type="checkbox" id="lgRem">아이디 기억하기</label>
+          <button class="lm-go" type="submit">로그인</button>
+          <p class="ad-msg" id="lgMsg" hidden></p>
+          <p class="lm-sw">처음이신가요? <button type="button" data-go="join">관리자 회원가입</button></p>
+        </form>
+        <form id="jnForm" class="lm-f" hidden>
+          <h1>관리자 회원가입</h1>
+          <input type="text" id="jnName" placeholder="이름 (예: 홍길동 센터장)" maxlength="20" aria-label="이름" required>
+          <input type="text" id="jnId" placeholder="아이디 (영문 소문자·숫자 4~20자)" maxlength="20" autocomplete="username" autocapitalize="off" spellcheck="false" aria-label="아이디" required>
+          <input type="password" id="jnPw" placeholder="비밀번호 (8자 이상)" autocomplete="new-password" aria-label="비밀번호" required>
+          <input type="password" id="jnPw2" placeholder="비밀번호 확인" autocomplete="new-password" aria-label="비밀번호 확인" required>
+          <input type="text" id="jnCode" placeholder="가입 코드 (로컬핀에서 받은 코드)" autocapitalize="characters" spellcheck="false" aria-label="가입 코드" required>
+          <button class="lm-go" type="submit">가입하고 시작하기</button>
+          <p class="ad-msg" id="jnMsg" hidden></p>
+          <p class="lm-sw">이미 계정이 있으신가요? <button type="button" data-go="login">로그인</button></p>
+        </form>
+        <p class="lm-copy">비밀번호를 잊으셨다면 로컬핀에 말씀해 주세요.<br>Copyright © 미래케어 평생교육원</p>
+      </div>
+    </div>
+  </section>
+
+  <div id="vApp" hidden>
+    <div class="ad-bar"><p><b id="adWho"></b>님, 안녕하세요.</p><div class="ad-btns"><a class="ad-ghost" href="index.html" target="_blank" rel="noopener">홈페이지 보기</a><button class="ad-ghost" type="button" id="adOut">로그아웃</button></div></div>
+    <div class="ad-tabs" role="tablist"><button type="button" role="tab" class="on" data-t="tApply" aria-selected="true">교육 신청 관리 <em id="apNew" hidden></em></button><button type="button" role="tab" data-t="tNews" aria-selected="false">소식 관리</button></div>
+    <div id="tApply">
+      <section class="ad-card">
+        <h2>교육 신청 <small id="apCount"></small></h2>
+        <p class="ad-sub">홈페이지 신청서로 들어온 신청입니다. 연락한 뒤 진행 상태를 바꾸고 메모를 남겨 두세요.</p>
+        <div class="ap-stats" id="apStats"></div>
+        <div class="ap-tools"><select id="apFCourse" aria-label="과정으로 거르기"><option value="">모든 과정</option></select><input type="search" id="apQ" placeholder="이름·연락처 찾기" aria-label="이름·연락처 찾기"><button type="button" class="ad-ghost" id="apCsv">엑셀(CSV) 내려받기</button></div>
+        <div id="apList"></div>
+      </section>
+    </div>
+    <div id="tNews" hidden>
+    <section class="ad-card">
+      <h2 id="adFormT">새 소식 쓰기</h2>
+      <p class="ad-sub">올리시면 홈페이지 소식 메뉴에 바로 보입니다.</p>
+      <form id="adForm">
+        <div class="ad-f"><span>분류</span><div class="ad-cats"><label><input type="radio" name="cat" value="공지"><span>공지</span></label><label><input type="radio" name="cat" value="모집"><span>모집</span></label><label><input type="radio" name="cat" value="현장"><span>현장</span></label></div></div>
+        <label class="ad-f"><span>제목</span><input type="text" id="adTitle" maxlength="60" placeholder="예) 2월 교육생 모집 안내"><em>60자까지 쓸 수 있습니다.</em></label>
+        <label class="ad-f"><span>내용</span><textarea id="adBody" maxlength="3000" placeholder="빈 줄을 한 번 넣으면 문단이 나뉩니다."></textarea></label>
+        <div class="ad-f"><span>사진 <small id="adPhN" style="font-weight:600;color:#6B7C7F">0 / 6장</small></span>
+          <div class="ad-ph" id="adPh"></div>
+          <label class="ad-pick" id="adPhPick" style="margin-top:10px;width:110px"><b>+</b>사진 고르기<input type="file" id="adFile" accept="image/*" multiple hidden></label>
+          <em>첫 번째 사진이 목록의 대표 사진이 됩니다. 사진은 올릴 때 자동으로 알맞은 크기로 줄어듭니다.</em></div>
+        <label class="ad-check"><input type="checkbox" id="adPin">목록 맨 위에 고정하기</label>
+        <div class="ad-btns"><button class="ad-go" type="submit" id="adSave">올리기</button><button class="ad-ghost" type="button" id="adCancel" hidden>고치기 취소</button></div>
+        <p class="ad-msg" id="adFormMsg" hidden></p>
+      </form>
+    </section>
+    <section class="ad-card">
+      <h2>올린 소식 <small id="adCount"></small></h2>
+      <div id="adList"></div>
+    </section>
+    </div>
+  </div>
+</main>
+<script src="mc-config.js?v=20261217c"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script src="apply-admin.js?v=20261217c"></script>
+<script src="news-admin.js?v=20261217c"></script>
+</body></html>
