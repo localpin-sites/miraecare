@@ -4,7 +4,7 @@
       post = document.getElementById('nwPost'), board = document.getElementById('nwBoard'), tabs = [].slice.call(document.querySelectorAll('.nw-tabs button'));
   var DEMO = /[?&]demo=1/.test(location.search), ALL = [], cat = '전체';
 
-  function photo(p) { return /^(https?:|img\/)/.test(p) ? p : C.url + '/storage/v1/object/public/news/' + p; }
+  function photo(p) { return /^(https?:|img\/)/.test(p) ? p : C.url + '/storage/v1/object/public/mc-news/' + p; }
   function day(s) { var d = new Date(s); return d.getFullYear() + '.' + ('0' + (d.getMonth() + 1)).slice(-2) + '.' + ('0' + d.getDate()).slice(-2); }
   function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
   function chip(c) { return el('span', 'nw-cat c-' + ({ '공지': 'n', '모집': 'r', '현장': 'f' }[c] || 'n'), c); }

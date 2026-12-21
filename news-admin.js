@@ -6,7 +6,7 @@
   function view(v) { views.forEach(function (x) { $(x).hidden = x !== v; }); $('adTop').hidden = v !== 'vApp'; }
   function msg(id, t, ok) { var m = $(id); m.textContent = t || ''; m.className = 'ad-msg' + (ok ? ' ok' : ''); m.hidden = !t; }
   function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
-  function photo(p) { return /^(https?:|img\/|blob:)/.test(p) ? p : C.url + '/storage/v1/object/public/news/' + p; }
+  function photo(p) { return /^(https?:|img\/|blob:)/.test(p) ? p : C.url + '/storage/v1/object/public/mc-news/' + p; }
   function day(s) { var d = new Date(s); return d.getFullYear() + '.' + ('0' + (d.getMonth() + 1)).slice(-2) + '.' + ('0' + d.getDate()).slice(-2); }
   var KO = { 'Invalid login credentials': '아이디 또는 비밀번호가 맞지 않습니다.', 'User already registered': '이미 쓰고 있는 아이디입니다. 다른 아이디를 적어 주세요.', 'MC_FULL': '관리자 아이디는 업체마다 2개까지 만들 수 있습니다. 이미 2개가 있어 더 만들 수 없습니다. 로컬핀에 말씀해 주세요.', 'MC_BAD_CODE': '가입 코드가 맞지 않습니다. 로컬핀에서 받은 코드를 확인해 주세요.', 'Database error saving new user': '가입 코드가 맞지 않습니다. 로컬핀에서 받은 코드를 확인해 주세요.' };
   function ko(e) { var m = (e && e.message) || String(e); return KO[m] || ('문제가 생겼습니다: ' + m); }
@@ -64,7 +64,7 @@
       else for (var i = 0; i < add.length; i++) {
         msg('adFormMsg', '사진 올리는 중… (' + (i + 1) + '/' + add.length + ')', true);
         var blob = await shrink(add[i].file), p = new Date().toISOString().slice(0, 7) + '/' + uid() + '.jpg';
-        var up = await sb.storage.from('news').upload(p, blob, { contentType: 'image/jpeg', cacheControl: '31536000' });
+        var up = await sb.storage.from('mc-news').upload(p, blob, { contentType: 'image/jpeg', cacheControl: '31536000' });
         if (up.error) throw up.error; paths.push(p);
       }
       var row = { category: cat, title: title, body: body, photos: paths, pinned: $('adPin').checked, updated_at: new Date().toISOString() };
@@ -72,7 +72,7 @@
       else {
         var r = edit ? await sb.from('mc_news').update(row).eq('id', edit.id) : await sb.from('mc_news').insert(row);
         if (r.error) throw r.error;
-        if (edit) { var gone = (edit.photos || []).filter(function (p) { return keep.indexOf(p) < 0; }); if (gone.length) await sb.storage.from('news').remove(gone); }
+        if (edit) { var gone = (edit.photos || []).filter(function (p) { return keep.indexOf(p) < 0; }); if (gone.length) await sb.storage.from('mc-news').remove(gone); }
       }
       var was = !!edit; reset(); msg('adFormMsg', was ? '고친 내용이 홈페이지에 반영되었습니다.' : '홈페이지 소식에 올라갔습니다.', true); mine();
     } catch (err) { msg('adFormMsg', ko(err)); }
@@ -102,7 +102,7 @@
       del.onclick = async function () {
         if (!confirm('"' + r.title + '" 소식을 지울까요?\n지우면 되돌릴 수 없습니다.')) return;
         if (DEMO) DEMO_ROWS.splice(DEMO_ROWS.indexOf(r), 1);
-        else { var d = await sb.from('mc_news').delete().eq('id', r.id); if (d.error) return alert(ko(d.error)); if (r.photos && r.photos.length) await sb.storage.from('news').remove(r.photos); }
+        else { var d = await sb.from('mc_news').delete().eq('id', r.id); if (d.error) return alert(ko(d.error)); if (r.photos && r.photos.length) await sb.storage.from('mc-news').remove(r.photos); }
         if (edit && edit.id === r.id) reset(); mine();
       };
       bt.appendChild(v); bt.appendChild(ed); bt.appendChild(del);
