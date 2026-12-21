@@ -23,3 +23,14 @@
   // 머리 그림자
   var h = document.querySelector('header'); if (h) addEventListener('scroll', function () { h.classList.toggle('sc', scrollY > 10); }, { passive: true });
 })();
+
+// 깨끗한 주소(miraecare.co.kr/) 유지
+(function () {
+  function clean() { if (location.hash || /index\.html$/.test(location.pathname)) history.replaceState(null, '', location.pathname.replace(/index\.html$/, '') + location.search); }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="#"]'); if (!a || e.defaultPrevented) return;
+    var id = a.getAttribute('href').slice(1), t = id === 'top' ? document.body : document.getElementById(id); if (!t) return;
+    e.preventDefault(); if (id === 'top') scrollTo({ top: 0, behavior: 'smooth' }); else t.scrollIntoView({ behavior: 'smooth' }); clean();
+  });
+  if (location.hash) { var t = document.getElementById(location.hash.slice(1)); if (t) setTimeout(function () { t.scrollIntoView(); clean(); }, 60); else clean(); } else clean();
+})();
