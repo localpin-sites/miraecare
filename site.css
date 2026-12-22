@@ -720,7 +720,7 @@ footer .brand img{height:40px}
 .cc-foot{margin:10px 0 0;font-size:13px;color:#6B7385;text-align:center}
 .sr-fee b.sm{font-size:16px}
 /* 이달의 과정 OPEN */
-.opn{padding-top:96px;padding-bottom:80px;overflow:hidden}
+.opn{padding-top:96px;padding-bottom:50px;overflow:hidden}
 .opn-h{text-align:center;font-size:42px;font-weight:800;letter-spacing:-.035em;margin:0 0 46px;color:var(--ink)}
 .opn-h em{font-style:normal;color:var(--pri)}
 .opn-stage{position:relative;height:470px;max-width:1100px;margin:0 auto}
@@ -969,8 +969,8 @@ header nav{margin-left:auto;margin-right:28px}
 .tc-meta svg{flex:none;width:16px;height:16px;fill:none;stroke:var(--pri);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .tc-dots{display:none}
 .dir-more{display:inline-block;margin-top:6px;font-size:14.5px;font-weight:800;color:var(--pri);border-bottom:1.5px solid currentColor;padding-bottom:2px}
-.dir-img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:24px;display:block}
-@media(max-width:720px){.dir-img{border-radius:16px}}
+.dir-img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:24px;display:block}
+@media(max-width:600px){.dir{grid-template-columns:1fr!important;gap:18px!important}.dir-photo{max-width:220px;margin:0 auto;width:100%}.dir-img{border-radius:18px}}
 @media(max-width:1100px){}
 @media(max-width:720px){
   .ab-teach{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px;gap:10px;margin:0 -20px;padding:4px 20px 8px;scrollbar-width:none}

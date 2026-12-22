@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@600;800&display=swap">
-<link rel="stylesheet" href="site.css?v=20261222">
+<link rel="stylesheet" href="site.css?v=20261222d">
 </head>
 <body data-tel="031-309-3428">
 <div class="notice"><div class="wrap nt"><p><span class="nt-tag">모집 중</span>1월 돌봄 교육생 모집 · 1월 17일(일)·24일(일) · 사회복지사 장기요양 실무 1월 개강</p><p class="nt-r">산모 원데이 클래스 1월 15일(금) · 문의 031-375-3423</p></div></div>
@@ -254,9 +254,9 @@
   <a class="qp-top" href="#top" aria-label="맨 위로">TOP ↑</a>
 </aside>
 <div class="mbar"><a href="tel:0313093428" class="mb-tel">전화 상담</a><a href="#" data-kakao class="mb-kk"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#FEE500"/><path fill="#3A1D1D" d="M20 10c-6.4 0-11.5 4-11.5 9 0 3.2 2.1 6 5.3 7.6l-1.1 4.1c-.1.4.3.7.6.5l4.8-3.2c.6.1 1.2.1 1.9.1 6.4 0 11.5-4 11.5-9.1S26.4 10 20 10z"/><text x="20" y="22.4" fill="#FEE500" font-size="7.2" font-weight="800" text-anchor="middle" font-family="Inter,sans-serif">TALK</text></svg>카톡 상담</a><a href="#" data-blog class="mb-bl"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#03C75A"/><path fill="#fff" d="M9 11h22a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3h-7l-4 4-4-4H9a3 3 0 0 1-3-3V14a3 3 0 0 1 3-3z"/><text x="20" y="22.5" fill="#03C75A" font-size="8.6" font-weight="800" text-anchor="middle" font-family="Inter,sans-serif">blog</text></svg>블로그</a></div>
-<script src="common.js?v=20261222"></script>
-<script src="mc-config.js?v=20261222"></script>
-<script src="apply.js?v=20261222"></script>
+<script src="common.js?v=20261222d"></script>
+<script src="mc-config.js?v=20261222d"></script>
+<script src="apply.js?v=20261222d"></script>
 <script>(function(){var E=[{"m": 1, "d": 15, "k": "mom", "n": "산모 원데이 클래스", "t": "오후 2시 ~ 4시", "f": "문의 031-375-3423", "w": "임신 6개월 이상 산모님 · A+케어랑 함께 운영", "a": "#c3", "tel": "031-375-3423"}, {"m": 1, "d": 17, "k": "c1", "n": "생활지원사·병원동행 교육", "t": "오후 1시 ~ 5시 · 4시간", "f": "교육비 15만 원 (자격증 발급 포함)", "w": "어르신 돌봄·병원동행 일을 시작하려는 분", "a": "#c1", "tel": "031-309-3428"}, {"m": 1, "d": 24, "k": "c2", "n": "간병·병원동행 교육", "t": "오후 1시 ~ 5시 · 4시간", "f": "교육비 15만 원 (자격증 발급 포함)", "w": "간병 일 시작·가족 간병·재취업을 준비하는 분", "a": "#c2", "tel": "031-309-3428"}],M=[].slice.call(document.querySelectorAll('.cl-m')),k=0,W='일월화수목금토',P=document.getElementById('clPick');
 function show(i){var e=E[i],dw=W[new Date(2027,e.m-1,e.d).getDay()];document.querySelectorAll('.cl-ev').forEach(function(b){b.classList.toggle('on',+b.dataset.ev===i)});
 P.className='cl-pick k-'+e.k;P.innerHTML='';function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x)n.textContent=x;return n}
@@ -288,7 +288,7 @@ function go(x){k=(x+n)%n;C.forEach(function(e,i){var d=(i-k+n)%n;e.className='oc
 function play(){clearInterval(T);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)T=setInterval(function(){go(k+1)},4000)}
 C.forEach(function(e,i){e.addEventListener('click',function(ev){if(!e.classList.contains('o-c')){ev.preventDefault();go(i);play()}})});
 document.getElementById('opPrev').onclick=function(){go(k-1);play()};document.getElementById('opNext').onclick=function(){go(k+1);play()};
-st.addEventListener('mouseenter',function(){clearInterval(T)});st.addEventListener('mouseleave',play);go(0);play();})();</script>
+function sw(el,prev,next){var x0=null,y0=0,drag=0;el.addEventListener('pointerdown',function(e){x0=e.clientX;y0=e.clientY;drag=0});el.addEventListener('pointermove',function(e){if(x0!==null&&Math.abs(e.clientX-x0)>8)drag=1});el.addEventListener('pointerup',function(e){if(x0===null)return;var dx=e.clientX-x0,dy=e.clientY-y0;x0=null;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)){dx<0?next():prev()}});el.addEventListener('pointercancel',function(){x0=null});el.addEventListener('click',function(e){if(drag){e.preventDefault();e.stopPropagation();drag=0}},true);el.style.touchAction='pan-y'}sw(st,function(){go(k-1);play()},function(){go(k+1);play()});st.addEventListener('mouseenter',function(){clearInterval(T)});st.addEventListener('mouseleave',play);go(0);play();})();</script>
 <script>(function(){var q=document.querySelector('.qp'),h=document.querySelector('.hero3');function f(){q.classList.toggle('show',scrollY>h.offsetHeight*.6)}addEventListener('scroll',f,{passive:true});f();})();</script>
 <script>(function(){var S=[].slice.call(document.querySelectorAll('.slide')),k=0,T,P=1,box=document.getElementById('slides'),TB=[].slice.call(document.querySelectorAll('.h3-tl button')),pl=document.getElementById('slPlay');
 function go(n){k=(n+S.length)%S.length;S.forEach(function(e,i){e.classList.toggle('on',i===k);e.setAttribute('aria-hidden',i!==k)});document.getElementById('slNow').textContent=k+1;TB.forEach(function(b,i){b.classList.toggle('on',i===k);b.setAttribute('aria-selected',i===k)});var tl=TB[k].parentNode;tl.scrollTo({left:TB[k].offsetLeft-tl.offsetLeft-12,behavior:'smooth'});box.classList.toggle('dark-on',S[k].classList.contains('dk'));}
@@ -297,5 +297,5 @@ document.getElementById('slPrev').onclick=function(){go(k-1);play()};document.ge
 box.addEventListener('mouseenter',function(){clearInterval(T)});box.addEventListener('mouseleave',play);
 TB.forEach(function(b,i){b.onclick=function(){go(i);play()}});document.getElementById('slPrev2').onclick=function(){go(k-1);play()};document.getElementById('slNext2').onclick=function(){go(k+1);play()};
 pl.onclick=function(){P=!P;pl.classList.toggle('paused',!P);pl.setAttribute('aria-label',P?'자동 넘김 멈춤':'자동 넘김 시작');P?play():clearInterval(T)};
-var m=location.hash.match(/^#s(\d)/);if(m){go(+m[1])}else{go(0);play()}})();</script>
+function sw(el,prev,next){var x0=null,y0=0,drag=0;el.addEventListener('pointerdown',function(e){x0=e.clientX;y0=e.clientY;drag=0});el.addEventListener('pointermove',function(e){if(x0!==null&&Math.abs(e.clientX-x0)>8)drag=1});el.addEventListener('pointerup',function(e){if(x0===null)return;var dx=e.clientX-x0,dy=e.clientY-y0;x0=null;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)){dx<0?next():prev()}});el.addEventListener('pointercancel',function(){x0=null});el.addEventListener('click',function(e){if(drag){e.preventDefault();e.stopPropagation();drag=0}},true);el.style.touchAction='pan-y'}sw(box,function(){go(k-1);play()},function(){go(k+1);play()});var tl=document.querySelector('.h3-tl'),mx=null,sl=0;tl.addEventListener('mousedown',function(e){mx=e.clientX;sl=tl.scrollLeft});addEventListener('mousemove',function(e){if(mx!==null)tl.scrollLeft=sl-(e.clientX-mx)});addEventListener('mouseup',function(){mx=null});var m=location.hash.match(/^#s(\d)/);if(m){go(+m[1])}else{go(0);play()}})();</script>
 </body></html>
